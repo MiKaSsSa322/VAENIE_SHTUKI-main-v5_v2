@@ -1,0 +1,16 @@
+{
+  "type": "frontiermilitary:workbench",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:leather"
+    }
+  ],
+  "result": {
+    "item": "frontiermilitary:empty_flask",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "frontiermilitary:workbench",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:white_wool"
+    },
+    {
+      "item": "frontiermilitary:water_flask"
+    }
+  ],
+  "result": {
+    "item": "frontiermilitary:medkit",
+    "count": 1
+  }
+}

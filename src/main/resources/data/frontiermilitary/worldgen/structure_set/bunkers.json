@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "frontiermilitary:bunker",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 22,
+    "separation": 8,
+    "salt": 1340915573,
+    "exclusion_zone": {
+      "other_set": "frontiermilitary:military_bases",
+      "chunk_count": 6
+    }
+  }
+}

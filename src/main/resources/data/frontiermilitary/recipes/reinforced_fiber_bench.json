@@ -1,0 +1,25 @@
+{
+  "type": "frontiermilitary:workbench",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:iron_nugget"
+    }
+  ],
+  "result": {
+    "item": "frontiermilitary:reinforced_fiber",
+    "count": 3
+  }
+}
