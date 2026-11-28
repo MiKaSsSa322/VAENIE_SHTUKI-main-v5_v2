@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "frontiermilitary:block/razor_wire"
+    },
+    "axis=x": {
+      "model": "frontiermilitary:block/razor_wire",
+      "y": 90
+    }
+  }
+}
