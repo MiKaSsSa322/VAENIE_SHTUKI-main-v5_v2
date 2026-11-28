@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "frontiermilitary:block/cargo_container_end",
+    "side": "frontiermilitary:block/cargo_container_side"
+  }
+}
