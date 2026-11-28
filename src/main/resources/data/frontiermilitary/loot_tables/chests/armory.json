@@ -1,0 +1,156 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 4,
+        "max": 7
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:pistol_ammo",
+          "weight": 14,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 4,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:rifle_ammo",
+          "weight": 12,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 4,
+                "max": 14
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:shotgun_shells",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:sniper_ammo",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:pulse_sidearm",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:ak74",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:shotgun",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:sniper",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:combat_helmet",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:plate_carrier",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:combat_trousers",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:combat_boots",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:medkit",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_nugget",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 4,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gunpowder",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "frontiermilitary:fuel_canister",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}
